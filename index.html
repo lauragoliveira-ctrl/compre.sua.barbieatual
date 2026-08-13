@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+    *{
+
+        padding: 0;
+        margin: 0;
+    }
+    .btnnav{
+        border-radius: 30%;
+        margin-left: 10px;
+        height: 4vh;
+        width: 130px;
+        color:deeppink;
+        border-radius: 20px;
+        background-color: pink;
+    }
+    .btnnav:hover{
+        background-color: darkorchid;
+        color:aqua
+    }
+    .btnfooter{
+        margin-left: 10px;
+        height: 50px;
+        width: 150px;
+        color:rgb(52, 119, 141);
+        background-color: rgb(236, 216, 252);
+        display: flex;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        border:solid 0px;
+        border-radius: 18px;
+    }
+    .btnfooter:hover{
+        background-color: rgb(123, 163, 201);
+    }
+    a{
+        text-decoration: none;
+    }
+    .card{
+        border: 1px solid rgb(0, 217, 255) ;
+        color:rgb(225, 127, 255);
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+    }
+    /* o @media serve para alterar as propriedades das tags com base no tamanho do dispositivo
+    para garantir a responsividade do site, temos que verificar como fica a estilização
+    em varios tamanhos de telas diferentes,pode ser que no computador fique ok, porem quando 
+    acessado pelo celular o site quebre. Nesse caso será necessário aplicar ajustes no tamanho
+    de tela com a @media()
+    
+    * Usamos o !important para forçar a estilização em uma tag, como a tag pode ter id e varias
+    classes o html e css precisam saber qual estilo aplicar, forçamos isso usando o !important 
+    no final do atributo
+    
+    */
+    @media(max-width: 750px){
+    button{
+        width: 50px!important;
+        height: 30px!important;
+    }
+
+    }
+    
+   </style>
+</head>
+<body>
+    <!-- semantica: é a parte linguística que estuda o significado e sentidos das palavras!
+     A partir da versão 5 do html, surgiram as tags semanticas que descrevem o significado
+     das parte do seu site para o navegador e outros desenvolvedores entenderem-->
+
+
+
+    <header style="background-color: indigo; height: 10vh; display:flex;align-items: center;justify-content: center;"> 
+        <!--cabeçalho da pagina-->
+        <nav style="background-color: blueviolet; display: flex; align-items: center;border-radius: 20px;">
+            <img src="https://www.rbsdirect.com.br/filestore/5/4/4/6/8/7/4_5dcc6ef51017d6a/4786445_608bc7b65fffac5.jpg?w=700"
+            alt="" height="33px" width="56px" >
+            <a href="./index.html"><button class="btnnav">inicio</button></a>
+            <a href="./sobre.html"><button class="btnnav">sobre nós</button></a>
+            <a href="./trabalhe.html"><button class="btnnav">trabalhe conosco</button></a>
+        </nav>
+    </header>
+    <main style="background-color: darkorchid; height: 70vh;"> 
+        <!--conteudo principal, é aonde irão as informações do site em si-->
+    <section style="background-color: aquamarine;height: 40%;
+     display: flex; align-items: center;flex-direction: column;"> 
+        <!--section,é uma sessão da pagina aonde voce pode colocar um conteudo
+        voce pode separar seu site em varias sessões!-->
+        <h1 style="color:cadetblue">BARBIE SHINE</h1>
+        <p style="color:cadetblue">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Est voluptatibus 
+            deserunt optio sunt rem suscipit error quibusdam officiis sint laudantium iure expedita 
+            tempora
+            ratione incidunt eligendi voluptatum quaerat, ad id!</p>
+
+    </section>
+    <section style="background-color: rgb(218, 32, 125); height: 60%;display: flex;">
+        <div style="width: 50%;height: 50%;background-color:rgb(255, 192, 213)">
+            <div class="card">
+                <h4>Barbie pegasus</h4>
+                <img src="https://upload.wikimedia.org/wikipedia/pt/0/04/Barbie_and_the_Magic_of_Pegasus.png" alt="" width="100px" height="60%">
+                <p>$70.000</p>
+            </div>
+
+
+        </div>
+        <div style="width: 50%;height: 50%;background-color:rgb(228, 83, 131);">
+            <div class="card" style="color: rgb(43, 226, 226);">
+                <h4>Barbie fayre</h4>
+                <img class="imgsection" src="https://upload.wikimedia.org/wikipedia/pt/thumb/9/90/Barbie_Fairytopia.jpg/250px-Barbie_Fairytopia.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="" width="100px" height="60%">
+                <p>$50.000</p>
+            </div>
+            <div>
+
+            <div style="width: 100%;height: 55%;background-color:rgb(228, 83, 131);">
+                <div class="card" style="color: rgb(245, 72, 159);background-color: aqua;">
+                <h4>Barbie mermaid</h4>
+                <img class="imgsection" src="https://upload.wikimedia.org/wikipedia/pt/thumb/9/90/Barbie_Fairytopia.jpg/250px-Barbie_Fairytopia.jpg?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="" width="100px" height="60%">
+                <p>$60.000</p>
+
+
+            </div>
+            </div>
+        
+
+
+        </div>
+
+    </section>
+    </main>
+    <footer style="background-color:lightskyblue;height: 20vh; display: flex; align-items: center;justify-content: center;"><!--o footer, é o rodapé da página-->
+        <nav style="display: flex; align-items: center; justify-content: center;">
+            <a href=""><button class="btnfooter">
+            <img src="https://img.icons8.com/3d-fluency/94/instagram-new.png" alt="" height="48px" width="48px"> instagram</button></a>
+
+        <a href=""><button class="btnfooter">
+            <img src="https://img.icons8.com/color/48/tiktok--v1.png" alt=""> tiktok</button></a>
+
+        <a href=""><button class="btnfooter">
+            <img src="https://img.icons8.com/ios-filled/50/twitterx--v1.png" alt=""> X</button></a>
+        </nav>
+
+    </footer>
+</body>
+</html>
